@@ -1,0 +1,16 @@
+{
+  "name": "Roma Plumbing Limited",
+  "short_name": "Roma Plumbing",
+  "description": "Family-owned plumbing excellence since 2009. 24/7 emergency service, licensed & insured.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563EB",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
